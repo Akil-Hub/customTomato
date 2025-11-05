@@ -1,0 +1,57 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+h1{
+    color: rgb(238, 142, 18);
+
+}
+.bannerBg{
+  
+
+    background: url(../images/tomato.jpg);
+    background-position:center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    
+
+}
+h1{
+    text-align: center;
+    font-size: 60px;
+}
+.flower-pic img{
+    height: 200px;
+    width: 300px;
+    
+
+    margin: 20px 40px;
+    padding: 4px 9px 8px 9px;
+    border-radius: 20px;
+    z-index: 1;
+    
+    
+}
+.clouds img{
+    height: 200px;
+    width: 300;
+    
+    margin-top: 20px;
+  
+    
+    border-radius: 20px;
+    
+}
+
+.overlay{
+    background: rgba(0, 0, 0, 0.4);
+    height: 100%;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    flex-direction: column;
+    row-gap: 100px;
+    
+
+}
